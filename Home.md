@@ -1,5 +1,5 @@
 
-![KGH Logo](https://)
+![KGH Logo](kghlogo1.png)
 
 # Welcome to the Public01 wiki!
 
