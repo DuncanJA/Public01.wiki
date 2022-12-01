@@ -7,7 +7,7 @@
 
 Changes.
 
-> Details. [label](Page2.md)
+> Details. [Link to page 2](page2.md)
 
 Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros quis urna.
 
